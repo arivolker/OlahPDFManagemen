@@ -1,0 +1,6 @@
+{
+  "name": "PDF Manipulation Client",
+  "description": "Dashboard client untuk manipulasi PDF (Merge, Compress, Extract, Protect) dengan tampilan modern light dan integrasi API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
